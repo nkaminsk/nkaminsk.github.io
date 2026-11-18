@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Compare website layouts | Dougie Management LLC</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="layouts.css">
+  <script src="chooser.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-row">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">D<span>.</span></span>
+        <span class="brand-name">Dougie<span>Management LLC</span></span>
+      </div>
+    </div>
+  </header>
+  <main class="shell comparison">
+    <h1>Choose a homepage layout.</h1>
+    <div class="choice-intro-row">
+      <p class="comparison-intro">Pick a layout to explore the photos and try the estimate form.</p>
+      <button class="button button-outline phone-preview-open" type="button" hidden>Try phone layouts <span aria-hidden="true">↗</span></button>
+    </div>
+    <div class="choice-grid">
+      <a class="choice" href="home.html" aria-labelledby="balanced-choice">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/preview-balanced-mobile-144.png 144w, assets/preview-balanced-mobile-320.png 320w" sizes="(max-width: 359px) 76px, (max-width: 430px) 92px, 108px">
+          <img src="assets/preview-balanced-544.png" srcset="assets/preview-balanced-544.png 544w, assets/preview-balanced-1088.png 1088w" sizes="(max-width: 410px) calc(100vw - 34px), (max-width: 650px) calc(100vw - 42px), (max-width: 800px) calc(50vw - 32px), (max-width: 1080px) calc(33vw - 35px), (max-width: 1420px) calc(33vw - 54px), 420px" width="1088" height="680" alt="">
+        </picture>
+        <div class="choice-copy">
+          <h2 id="balanced-choice">Balanced homepage <span aria-hidden="true">↗</span></h2>
+          <p>Introduces Jeff’s crew, their work, and how to get an estimate.</p>
+        </div>
+      </a>
+      <a class="choice" href="projects.html" aria-labelledby="projects-choice">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/preview-projects-mobile-144.png 144w, assets/preview-projects-mobile-320.png 320w" sizes="(max-width: 359px) 76px, (max-width: 430px) 92px, 108px">
+          <img src="assets/preview-projects-544.png" srcset="assets/preview-projects-544.png 544w, assets/preview-projects-1088.png 1088w" sizes="(max-width: 410px) calc(100vw - 34px), (max-width: 650px) calc(100vw - 42px), (max-width: 800px) calc(50vw - 32px), (max-width: 1080px) calc(33vw - 35px), (max-width: 1420px) calc(33vw - 54px), 420px" width="1088" height="680" alt="">
+        </picture>
+        <div class="choice-copy">
+          <h2 id="projects-choice">Project-first <span aria-hidden="true">↗</span></h2>
+          <p>Opens with a walk-in shower and two more tile projects.</p>
+        </div>
+      </a>
+      <a class="choice" href="estimate.html" aria-labelledby="estimate-choice">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/preview-estimate-mobile-144.png 144w, assets/preview-estimate-mobile-320.png 320w" sizes="(max-width: 359px) 76px, (max-width: 430px) 92px, 108px">
+          <img src="assets/preview-estimate-544.png" srcset="assets/preview-estimate-544.png 544w, assets/preview-estimate-1088.png 1088w" sizes="(max-width: 410px) calc(100vw - 34px), (max-width: 650px) calc(100vw - 42px), (max-width: 800px) calc(50vw - 32px), (max-width: 1080px) calc(33vw - 35px), (max-width: 1420px) calc(33vw - 54px), 420px" width="1088" height="680" alt="">
+        </picture>
+        <div class="choice-copy">
+          <h2 id="estimate-choice">Estimate-first <span aria-hidden="true">↗</span></h2>
+          <p>Puts the project request form up front.</p>
+        </div>
+      </a>
+    </div>
+    <p class="comparison-note">Photos show Dougie’s completed work. The estimate forms are in demo mode.</p>
+  </main>
+  <dialog class="phone-preview" aria-label="Phone layout preview">
+    <div class="phone-toolbar">
+      <label>Phone preview
+        <select aria-label="Homepage layout"></select>
+      </label>
+      <form method="dialog"><button class="button button-outline" autofocus>Close</button></form>
+    </div>
+    <div class="phone-screen"></div>
+  </dialog>
+</body>
+</html>
