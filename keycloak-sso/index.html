@@ -73,16 +73,23 @@
             <p class="role-label"><span aria-hidden="true">●</span> Existing Keycloak owner</p>
             <h3 id="invite-heading">Start with a scoped invitation.</h3>
             <p>Sign in with your existing Keycloak administrator account. <strong>Links</strong> opens with active setup links across accessible realms: unexpired invitations waiting to start or in progress. Search the paged <strong>Realm</strong> and <strong>Organization</strong> filters to narrow the list, then choose the realm for a new link.</p>
-            <p>Check one or more organizations, or choose <strong>Realm Connection (no orgs)</strong>. No configured domains are needed. Set the protocol, expiry and testing policy, then share the link with the customer's identity-provider administrator.</p>
+            <p>Check one or more organizations, or choose <strong>Realm Connection (no orgs)</strong>. No configured domains are needed. Choose the connection display name and whether to show it as a button on the Keycloak login page. The recipient sees this choice on the welcome and activation screens. Set the protocol, expiry and testing policy, then share the link with the customer's identity-provider administrator.</p>
             <aside class="stage-aside"><strong>Your backend can do this too.</strong> Issue setup links through the REST API using an authorized Keycloak service account.</aside>
             <p class="stage-takeaway">One invitation creates one connection, shared by every selected organization.</p>
             <a class="text-link supporting-link" href="assets/links-workspace.png" data-enlarge data-caption="Links workspace — active setup links across accessible realms" target="_blank" rel="noopener">See the links home <span aria-hidden="true">↗</span></a>
           </div>
+          <div class="invitation-screens">
           <figure class="product-screen">
             <div class="screen-toolbar"><span>Owner panel <span aria-hidden="true">/</span> Two organizations, one connection</span><a href="assets/create-shared-link.png" class="enlarge-link" data-enlarge data-caption="Create a setup link for two organizations" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-            <div class="screen-scroll"><img src="assets/create-shared-link.png" width="1440" height="1250" alt="Create setup link with both selected organizations kept above the searchable, paged results." fetchpriority="high"></div>
-            <figcaption>SSO Setup Links · one shared connection for two organizations</figcaption>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/create-shared-link-detail.png" width="303" height="381"><img src="assets/create-shared-link.png" width="487" height="572" alt="Create setup link with both selected organizations kept above the searchable, paged results." fetchpriority="high"></picture></div>
+            <figcaption>One shared connection for Northstar East and Northstar West</figcaption>
           </figure>
+          <figure class="product-screen">
+            <div class="screen-toolbar"><span>Owner · login-page button</span><a href="assets/login-page-setting.png" class="enlarge-link" data-enlarge data-caption="Owner · login-page button" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/login-page-setting-detail.png" width="303" height="34"><img src="assets/login-page-setting.png" width="487" height="524" alt="The issuer sets the connection display name and checks Show as a button on the login page." loading="lazy"></picture></div>
+            <figcaption>Owner · login-page button</figcaption>
+          </figure>
+          </div>
         </article>
 
         <article class="walkthrough-step" id="register" data-step="register" aria-labelledby="register-heading">
@@ -96,9 +103,9 @@
             <aside class="stage-aside"><strong>Register the exact values.</strong> The callback belongs to this connection. A realm address alone does not replace it.</aside>
           </div>
           <div class="protocol-screens">
-            <figure class="product-screen"><div class="screen-toolbar"><span>Customer wizard / Choose connection type</span><a href="assets/connection-type-choices.png" class="enlarge-link" data-enlarge data-caption="Choose Custom OIDC or Custom SAML" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><img src="assets/connection-type-choices.png" width="1440" height="1000" alt="Connection selection with Custom OIDC and Custom SAML buttons, without a provider recipe dropdown." loading="lazy"></div><figcaption>Choose the connection type allowed by the invitation</figcaption></figure>
-            <figure class="product-screen" data-protocol="oidc"><div class="screen-toolbar"><span>Customer wizard / Create application</span><a href="assets/oidc-registration.png" class="enlarge-link" data-enlarge data-caption="OIDC — register the exact callback first" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><img src="assets/oidc-registration.png" width="1440" height="1000" alt="OIDC Create application screen showing the exact redirect URI before credentials are entered." loading="lazy"></div><figcaption>OIDC · exact application callback</figcaption></figure>
-            <figure class="product-screen" data-protocol="saml"><div class="screen-toolbar"><span>Customer wizard / Create application</span><a href="assets/saml-registration.png" class="enlarge-link" data-enlarge data-caption="SAML — ACS URL and Audience URI" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><img src="assets/saml-registration.png" width="1440" height="1000" alt="SAML Create application screen showing both the ACS URL and SP entity ID, also called the Audience URI." loading="lazy"></div><figcaption>SAML · ACS URL and Audience URI</figcaption></figure>
+            <figure class="product-screen"><div class="screen-toolbar"><span>Customer wizard / Choose connection type</span><a href="assets/connection-type-choices.png" class="enlarge-link" data-enlarge data-caption="Choose Custom OIDC or Custom SAML" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/connection-type-choices-detail.png" width="348" height="640"><img src="assets/connection-type-choices.png" width="934" height="430" alt="Connection selection with Custom OIDC and Custom SAML buttons, without a provider recipe dropdown." loading="lazy"></picture></div><figcaption>Choose the connection type allowed by the invitation</figcaption></figure>
+            <figure class="product-screen" data-protocol="oidc"><div class="screen-toolbar"><span>Customer wizard / Create application</span><a href="assets/oidc-registration.png" class="enlarge-link" data-enlarge data-caption="OIDC — register the exact callback first" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/oidc-registration-detail.png" width="348" height="68"><img src="assets/oidc-registration.png" width="934" height="200" alt="OIDC Create application screen showing the exact redirect URI before credentials are entered." loading="lazy"></picture></div><figcaption>OIDC · exact application callback</figcaption></figure>
+            <figure class="product-screen" data-protocol="saml"><div class="screen-toolbar"><span>Customer wizard / Create application</span><a href="assets/saml-registration.png" class="enlarge-link" data-enlarge data-caption="SAML — ACS URL and Audience URI" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/saml-registration-detail.png" width="348" height="295"><img src="assets/saml-registration.png" width="934" height="246" alt="SAML Create application screen showing both the ACS URL and SP entity ID, also called the Audience URI." loading="lazy"></picture></div><figcaption>SAML · ACS URL and Audience URI</figcaption></figure>
           </div>
         </article>
 
@@ -120,12 +127,12 @@
           <div class="protocol-screens">
             <figure class="product-screen" data-protocol="oidc">
               <div class="screen-toolbar"><span>Customer wizard <span aria-hidden="true">/</span> OIDC configuration</span><a href="assets/oidc-configuration.png" class="enlarge-link" data-enlarge data-caption="OIDC — discovery URL and application credentials" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-              <div class="screen-scroll"><img src="assets/oidc-configuration.png" width="1440" height="1380" alt="OIDC automatic configuration with required OpenID configuration URL, client ID and masked client secret, with Advanced collapsed." loading="lazy"></div>
+              <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/oidc-configuration-detail.png" width="348" height="74"><img src="assets/oidc-configuration.png" width="934" height="774" alt="OIDC automatic configuration with required OpenID configuration URL, client ID and masked client secret, with Advanced collapsed." loading="lazy"></picture></div>
               <figcaption>Actual customer interface · OIDC configuration</figcaption>
             </figure>
             <figure class="product-screen" data-protocol="saml">
               <div class="screen-toolbar"><span>Customer wizard <span aria-hidden="true">/</span> SAML configuration</span><a href="assets/saml-configuration.png" class="enlarge-link" data-enlarge data-caption="SAML — automatic metadata URL import" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-              <div class="screen-scroll"><img src="assets/saml-configuration.png" width="1440" height="1028" alt="SAML automatic configuration with one required metadata URL, a Manual option and collapsed Advanced settings." loading="lazy"></div>
+              <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/saml-configuration-detail.png" width="348" height="74"><img src="assets/saml-configuration.png" width="934" height="422" alt="SAML automatic configuration with one required metadata URL, a Manual option and collapsed Advanced settings." loading="lazy"></picture></div>
               <figcaption>Actual customer interface · SAML configuration</figcaption>
             </figure>
           </div>
@@ -142,8 +149,8 @@
             <aside class="stage-aside"><strong>Save, then test.</strong> Choose Create connection to save the configuration and open the test screen. Activation happens after testing.</aside>
           </div>
           <div class="protocol-screens">
-            <figure class="product-screen" data-protocol="oidc"><div class="screen-toolbar"><span>Customer wizard / Map claims</span><a href="assets/oidc-mappings.png" class="enlarge-link" data-enlarge data-caption="OIDC — profile defaults and an added realm-approved field" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><img src="assets/oidc-mappings.png" width="1440" height="1545" alt="OIDC profile defaults, a required email mapping, and an optional employeeId field added from the realm-approved list." loading="lazy"></div><figcaption>OIDC · profile defaults plus an approved custom field</figcaption></figure>
-            <figure class="product-screen" data-protocol="saml"><div class="screen-toolbar"><span>Customer wizard / Map claims</span><a href="assets/saml-mappings.png" class="enlarge-link" data-enlarge data-caption="SAML — stable identity and realm-approved custom mappings" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><img src="assets/saml-mappings.png" width="1440" height="1651" alt="SAML stable identity source, required profile defaults and an added optional employeeId mapping." loading="lazy"></div><figcaption>SAML · stable identity and approved user fields</figcaption></figure>
+            <figure class="product-screen" data-protocol="oidc"><div class="screen-toolbar"><span>Customer wizard / Map claims</span><a href="assets/oidc-mappings.png" class="enlarge-link" data-enlarge data-caption="OIDC — profile defaults and an added realm-approved field" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/oidc-mappings-detail.png" width="348" height="215"><img src="assets/oidc-mappings.png" width="934" height="1165" alt="OIDC email mapping from the identity provider into the Keycloak user field." loading="lazy"></picture></div><figcaption>OIDC · profile defaults plus an approved custom field</figcaption></figure>
+            <figure class="product-screen" data-protocol="saml"><div class="screen-toolbar"><span>Customer wizard / Map claims</span><a href="assets/saml-mappings.png" class="enlarge-link" data-enlarge data-caption="SAML — stable identity and realm-approved custom mappings" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/saml-mappings-detail.png" width="348" height="66"><img src="assets/saml-mappings.png" width="934" height="1211" alt="A stable SAML user identity source and the connection’s configured mappings." loading="lazy"></picture></div><figcaption>SAML · stable identity and approved user fields</figcaption></figure>
           </div>
         </article>
 
@@ -163,12 +170,12 @@
           <div class="protocol-screens">
             <figure class="product-screen" data-protocol="oidc">
               <div class="screen-toolbar"><span>Customer wizard <span aria-hidden="true">/</span> OIDC test results</span><a href="assets/oidc-tests.png" class="enlarge-link" data-enlarge data-caption="OIDC — matching sign-ins, Test details and activation" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-              <div class="screen-scroll"><img src="assets/oidc-tests.png" width="1440" height="3386" alt="Two successful OIDC sign-ins, expandable Test details under each result, and activation on the same page." loading="lazy"></div>
+              <div class="screen-scroll"><img src="assets/oidc-tests-detail.png" width="311" height="109" alt="The OIDC test confirms both sign-ins returned the same identifier." loading="lazy"></div>
               <figcaption>Two successful sign-in tests · OIDC</figcaption>
             </figure>
             <figure class="product-screen" data-protocol="saml">
               <div class="screen-toolbar"><span>Customer wizard <span aria-hidden="true">/</span> SAML test results</span><a href="assets/saml-tests.png" class="enlarge-link" data-enlarge data-caption="SAML — matching sign-ins, Test details and activation" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-              <div class="screen-scroll"><img src="assets/saml-tests.png" width="1440" height="3060" alt="Two successful SAML sign-ins with a confirmed user ID, expandable Test details, and activation available." loading="lazy"></div>
+              <div class="screen-scroll"><img src="assets/saml-tests-detail.png" width="311" height="109" alt="The SAML test confirms both sign-ins returned the same identifier." loading="lazy"></div>
               <figcaption>Two successful sign-in tests · SAML</figcaption>
             </figure>
           </div>
@@ -183,18 +190,11 @@
             <aside class="stage-aside"><strong>Update the same connection later.</strong> Open <strong>Connections</strong> and choose <strong>Create update link</strong> on its row. Its existing organizations stay attached.</aside>
             <p class="stage-takeaway">Keycloak continues to own users, sessions and access decisions.</p>
           </div>
-          <div class="protocol-screens">
-            <figure class="product-screen" data-protocol="oidc">
-              <div class="screen-toolbar"><span>Customer wizard <span aria-hidden="true">/</span> OIDC activation</span><a href="assets/connection-active.png" class="enlarge-link" data-enlarge data-caption="Shared OIDC connection activated" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-              <div class="screen-scroll"><img src="assets/connection-active.png" width="1440" height="1000" alt="The completed setup confirming that the shared OIDC connection is active." loading="lazy"></div>
-              <figcaption>Actual activation screen · OIDC connection</figcaption>
-            </figure>
-            <figure class="product-screen" data-protocol="saml">
-              <div class="screen-toolbar"><span>Customer wizard <span aria-hidden="true">/</span> SAML activation</span><a href="assets/connection-active.png" class="enlarge-link" data-enlarge data-caption="SAML wizard — connection activated" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-              <div class="screen-scroll"><img src="assets/connection-active.png" width="1440" height="1000" alt="The completed setup confirming that the SAML connection is active." loading="lazy"></div>
-              <figcaption>Actual activation screen · SAML connection</figcaption>
-            </figure>
-          </div>
+          <figure class="product-screen">
+            <div class="screen-toolbar"><span>Shared SSO connection activated</span><a href="assets/connection-active.png" class="enlarge-link" data-enlarge data-caption="Shared SSO connection activated" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/connection-active-detail.png" width="390" height="342"><img src="assets/connection-active.png" width="660" height="349" alt="The completion screen confirms single sign-on is active and offers the configured application and support links." loading="lazy"></picture></div>
+            <figcaption>Shared SSO connection activated</figcaption>
+          </figure>
         </article>
       </div>
 
@@ -227,7 +227,7 @@
         <div class="workspace-copy"><h3>Active invitations, together.</h3><p>The Links home brings together invitations across accessible realms. Search the paged filters by name or ID, inspect progress with <strong>View</strong>, or create a new setup link.</p><p>A selected realm stays selected when you switch between <strong>Instance profiles</strong> and <strong>Realm profiles</strong>, or between <strong>Instance settings</strong> and <strong>Realm settings</strong>.</p><a class="text-link supporting-link" href="#profiles-settings">Explore profiles and settings <span aria-hidden="true">↓</span></a></div>
         <figure class="product-screen">
           <div class="screen-toolbar"><span>Owner panel <span aria-hidden="true">/</span> Links</span><a href="assets/links-workspace.png" class="enlarge-link" data-enlarge data-caption="Links workspace — active setup links across accessible realms" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-          <div class="screen-scroll"><img src="assets/links-workspace.png" width="1440" height="1000" alt="Links workspace showing active invitations, realm and organization filters, and navigation to Connections, Activity, Profiles and Settings." loading="lazy"></div>
+          <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/links-workspace-detail.png" width="136" height="206"><img src="assets/links-workspace.png" width="1280" height="786" alt="Links workspace showing active invitations, realm and organization filters, and navigation to Connections, Activity, Profiles and Settings." loading="lazy"></picture></div>
           <figcaption>Links home · one list across accessible realms</figcaption>
         </figure>
       </div>
@@ -241,7 +241,7 @@
           <p>A flat list shows connections across accessible realms, including realm connections with no organizations. Search the paged <strong>Realm</strong> and <strong>Organization</strong> filters to narrow it. Each row keeps the realm and associated organizations visible.</p>
           <figure class="product-screen">
             <div class="screen-toolbar"><span>Owner panel <span aria-hidden="true">/</span> Connections</span><a href="assets/connections-workspace.png" class="enlarge-link" data-enlarge data-caption="Connections workspace — flat list with realm and organization filters" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-            <div class="screen-scroll"><img src="assets/connections-workspace.png" width="1440" height="1198" alt="Flat Connections list with realm and organization filters, visible organization associations, and a Create update link action on each permitted row." loading="lazy"></div>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/connections-workspace-detail.png" width="75" height="524"><img src="assets/connections-workspace.png" width="1280" height="1267" alt="Flat Connections list with realm and organization filters, visible organization associations, and a Create update link action on each permitted row." loading="lazy"></picture></div>
             <figcaption>Connections · accessible realms, visible associations, direct update actions</figcaption>
           </figure>
         </div>
@@ -250,34 +250,67 @@
           <p>Choose <strong>Create update link</strong> on the connection row. The update affects every organization using it, and the issuer must have permission for all of them. If its associations change, issue a fresh update link. Native Keycloak membership and sign-in rules still apply.</p>
           <figure class="product-screen">
             <div class="screen-toolbar"><span>Owner panel <span aria-hidden="true">/</span> Update invitation</span><a href="assets/update-shared-link.png" class="enlarge-link" data-enlarge data-caption="Update link scoped to every organization using the connection" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
-            <div class="screen-scroll"><img src="assets/update-shared-link.png" width="1440" height="1250" alt="The update invitation form names both organizations affected by the shared connection update." loading="lazy"></div>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/update-shared-link-detail.png" width="303" height="71"><img src="assets/update-shared-link.png" width="487" height="352" alt="The update invitation form names both organizations affected by the shared connection update." loading="lazy"></picture></div>
             <figcaption>A new invitation · the same connection and organizations</figcaption>
           </figure>
-          <a class="text-link supporting-link" href="assets/update-connection.png" data-enlarge data-caption="Customer update screen — only permitted changes are available" target="_blank" rel="noopener">See the customer’s update screen <span aria-hidden="true">↗</span></a>
-          <a class="text-link supporting-link" href="assets/update-complete.png" data-enlarge data-caption="The tested update is active for both organizations" target="_blank" rel="noopener">See the completed update <span aria-hidden="true">↗</span></a>
+          <a class="text-link supporting-link" href="assets/update-connection.png" data-enlarge data-caption="OIDC credential rotation — replacement client secret" target="_blank" rel="noopener">See the replacement credential form <span aria-hidden="true">↗</span></a>
+          <a class="text-link supporting-link" href="assets/update-complete.png" data-enlarge data-caption="OIDC credential rotation — the replacement credential is active" target="_blank" rel="noopener">See the credential rotation receipt <span aria-hidden="true">↗</span></a>
+          <p>For a display name or another profile-approved change, issue a maintenance link. The recipient selects the change and signs in twice with the same account. <strong>Apply tested changes</strong> makes the update live for both organizations.</p>
+          <figure class="product-screen">
+            <div class="screen-toolbar"><span>Maintenance · apply the tested change</span><a href="assets/maintenance-apply.png" class="enlarge-link" data-enlarge data-caption="Maintenance · apply the tested change" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/maintenance-apply-detail.png" width="430" height="920"><img src="assets/maintenance-apply.png" width="1280" height="900" alt="The maintenance form confirms both sign-ins passed and offers Apply tested changes." loading="lazy"></picture></div>
+            <figcaption>Maintenance · apply the tested change</figcaption>
+          </figure>
         </div>
       </div>
+    </section>
+
+    <section class="shell section-space" id="provisioning" aria-labelledby="provisioning-heading">
+      <div class="section-heading"><h2 id="provisioning-heading">Offer directory provisioning with SCIM</h2><p>This example uses one organization, Northstar East. A realm-wide connection is also eligible. A connection shared by multiple organizations supports SSO only.</p></div>
+      <div class="workspace-grid">
+        <article><h3>Choose the token permissions</h3><p>Set <code>KC_IDP_SETUP_PROVISIONING_ENABLED=true</code> during the Keycloak build and at runtime. In production, set <code>KC_SCIM_PROVISIONING_RATE_LIMIT_HMAC_KEY</code> to the same secret of at least 32 random bytes on every node. An issuer with <code>manage-realm</code>, <code>manage-identity-providers</code> and <code>manage-users</code> can select <strong>Include provisioning</strong>, permitted user and group operations, and a token lifetime of 1–366 days. To offer it on an existing connection, choose <strong>Add provisioning</strong> in an update invitation.</p><figure class="product-screen">
+            <div class="screen-toolbar"><span>Owner · provisioning on a single-organization invitation</span><a href="assets/scim-invitation.png" class="enlarge-link" data-enlarge data-caption="Owner · provisioning on a single-organization invitation" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/scim-invitation-detail.png" width="303" height="34"><img src="assets/scim-invitation.png" width="487" height="384" alt="The owner includes provisioning and chooses operations and token lifetime." loading="lazy"></picture></div>
+            <figcaption>Owner · provisioning on a single-organization invitation</figcaption>
+          </figure></article>
+        <article><h3>Connect the customer’s directory</h3><p>After SSO activation, the recipient can choose <strong>Turn on provisioning</strong> or <strong>Skip</strong>. Turning it on displays the SCIM base URL, a bearer token shown once, and its expiration. Enter them in the customer’s directory. Map <code>externalId</code> to the OIDC <code>sub</code> or the stable SAML identifier used for sign-in.</p><figure class="product-screen">
+            <div class="screen-toolbar"><span>Recipient · optional provisioning</span><a href="assets/scim-offer.png" class="enlarge-link" data-enlarge data-caption="Recipient · optional provisioning" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/scim-offer-detail.png" width="348" height="152"><img src="assets/scim-offer.png" width="598" height="127" alt="A signed-in recipient can turn on provisioning or skip the offer after SSO activation." loading="lazy"></picture></div>
+            <figcaption>Recipient · optional provisioning</figcaption>
+          </figure></article>
+        <article><h3>Return to the receipt</h3><p>Reloading the wizard shows that provisioning was set up. The owner can inspect the directory and its current state in the provisioning console.</p><figure class="product-screen">
+            <div class="screen-toolbar"><span>Recipient · provisioning receipt</span><a href="assets/scim-complete.png" class="enlarge-link" data-enlarge data-caption="Recipient · provisioning receipt" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
+            <div class="screen-scroll"><img src="assets/scim-complete.png" width="348" height="85" alt="A returning recipient sees confirmation after setting up provisioning." loading="lazy"></div>
+            <figcaption>Recipient · provisioning receipt</figcaption>
+          </figure></article>
+        <article><h3>Manage the active directory</h3><p>Use the directory name and ID to select the connection. SCIM clients can page through more than 1,000 users or groups. Each page holds up to 100 resources, and <code>totalResults</code> counts all visible matches. Replace expiring credentials here. Disabling a directory permanently retires its access and asks for confirmation.</p><figure class="product-screen">
+            <div class="screen-toolbar"><span>Owner · active directory</span><a href="assets/scim-owner.png" class="enlarge-link" data-enlarge data-caption="Owner · active directory" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div>
+            <div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/scim-owner-detail.png" width="390" height="161"><img src="assets/scim-owner.png" width="1280" height="844" alt="The provisioning console identifies the named directory and its current state." loading="lazy"></picture></div>
+            <figcaption>Owner · active directory</figcaption>
+          </figure></article>
+      </div>
+      <p class="settings-note">If creating a user returns HTTP 409 and the SCIM error identifies a realm default group that grants roles, review the group and its ancestors in Keycloak. The request rolls back. After a realm administrator resolves the policy conflict, the directory can retry the same create.</p>
     </section>
 
     <section class="shell section-space" id="profiles-settings" aria-labelledby="profiles-settings-heading">
       <div class="section-heading"><p class="eyebrow">Reusable rules and defaults</p><h2 id="profiles-settings-heading">Choose the scope.<br>Keep the chosen realm.</h2><p>Named Instance and Realm switches make the scope explicit. Instance scope requires instance administrator access; switching scope preserves the selected realm.</p></div>
       <div class="workspace-grid">
-        <article id="instance-profiles"><h3>Instance profiles</h3><p>Save shared setup rules for use across realms. A link still targets one realm and its authorized organizations.</p>
-          <figure class="product-screen"><div class="screen-toolbar"><span>Profiles <span aria-hidden="true">/</span> Instance profiles</span><a href="assets/instance-profiles.png" class="enlarge-link" data-enlarge data-caption="Profiles — Instance profiles with the explicit scope switch" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div><div class="screen-scroll"><img src="assets/instance-profiles.png" width="1440" height="1000" alt="Profiles workspace with Instance profiles selected and a separate Realm profiles switch." loading="lazy"></div><figcaption>Shared profiles · instance administrator scope</figcaption></figure>
+        <article id="instance-profiles"><h3>Instance profiles</h3><p><strong>Northstar enterprise standard</strong> supplies shared setup rules for use across realms. A link still targets one realm and its authorized organizations.</p>
+          <figure class="product-screen"><div class="screen-toolbar"><span>Profiles <span aria-hidden="true">/</span> Instance profiles</span><a href="assets/instance-profiles.png" class="enlarge-link" data-enlarge data-caption="Profiles — Instance profiles with the explicit scope switch" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/instance-profiles-detail.png" width="356" height="186"><img src="assets/instance-profiles.png" width="1280" height="732" alt="Profiles workspace with Instance profiles selected and a separate Realm profiles switch." loading="lazy"></picture></div><figcaption>Shared profiles · instance administrator scope</figcaption></figure>
         </article>
-        <article id="realm-profiles"><h3>Realm profiles</h3><p>Profiles supply default mappings, required fields and source-editing rules. A shared instance profile can be reused across realms; custom fields still need to exist and be approved in each destination realm for new connections.</p>
-          <figure class="product-screen"><div class="screen-toolbar"><span>Profiles <span aria-hidden="true">/</span> Realm profiles</span><a href="assets/realm-profiles.png" class="enlarge-link" data-enlarge data-caption="Profiles — Realm profiles with the selected realm preserved" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div><div class="screen-scroll"><img src="assets/realm-profiles.png" width="1440" height="1162" alt="Profiles workspace with Realm profiles selected and the chosen realm visible beside the scope controls." loading="lazy"></div><figcaption>Realm profiles · rules for the chosen realm</figcaption></figure>
+        <article id="realm-profiles"><h3>Realm profiles</h3><p>The <strong>Customer portal workforce</strong> realm profile supplies default mappings, required fields and source-editing rules. A shared instance profile can be reused across realms; custom fields still need to exist and be approved in each destination realm for new connections.</p>
+          <figure class="product-screen"><div class="screen-toolbar"><span>Profiles <span aria-hidden="true">/</span> Realm profiles</span><a href="assets/realm-profiles.png" class="enlarge-link" data-enlarge data-caption="Profiles — Realm profiles with the selected realm preserved" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/realm-profiles-detail.png" width="356" height="163"><img src="assets/realm-profiles.png" width="1280" height="919" alt="Profiles workspace with Realm profiles selected and the chosen realm visible beside the scope controls." loading="lazy"></picture></div><figcaption>Realm profiles · rules for the chosen realm</figcaption></figure>
         </article>
         <article id="instance-settings"><h3>Instance settings</h3><p>Set shared defaults once. Under <strong>After-setup links</strong>, enter an optional full HTTPS <strong>Support URL</strong> for help and <strong>Return URL</strong> for your application. Each realm inherits both values.</p>
-          <figure class="product-screen"><div class="screen-toolbar"><span>Settings <span aria-hidden="true">/</span> Instance settings</span><a href="assets/instance-settings.png" class="enlarge-link" data-enlarge data-caption="Settings — Instance defaults and optional after-setup URLs" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div><div class="screen-scroll"><img src="assets/instance-settings.png" width="1440" height="1142" alt="Instance settings with optional Support URL and Return URL fields under After-setup links." loading="lazy"></div><figcaption>Instance defaults · configure the actual destination URLs</figcaption></figure>
+          <figure class="product-screen"><div class="screen-toolbar"><span>Settings <span aria-hidden="true">/</span> Instance settings</span><a href="assets/instance-settings.png" class="enlarge-link" data-enlarge data-caption="Settings — Instance defaults and optional after-setup URLs" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/instance-settings-detail.png" width="356" height="312"><img src="assets/instance-settings.png" width="1166" height="291" alt="Instance settings with optional Support URL and Return URL fields under After-setup links." loading="lazy"></picture></div><figcaption>Instance defaults · configure the actual destination URLs</figcaption></figure>
         </article>
         <article id="realm-settings"><h3>Realm settings</h3><p>Under <strong>Approved custom fields</strong>, choose existing fields from this realm’s Keycloak User profile. Customers can add them during new connection setup, even when they are absent from profile defaults. The extension does not create user fields. Each invitation keeps its saved list; changes affect future invitations.</p>
-          <figure class="product-screen"><div class="screen-toolbar"><span>Settings <span aria-hidden="true">/</span> Realm settings</span><a href="assets/realm-settings.png" class="enlarge-link" data-enlarge data-caption="Settings — realm-approved custom fields and optional completion links" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div><div class="screen-scroll"><img src="assets/realm-settings.png" width="1440" height="2554" alt="Realm settings with employeeId approved for new connection mappings and separate optional Support and Return URLs." loading="lazy"></div><figcaption>Realm settings · custom field approval and optional completion links</figcaption></figure>
+          <figure class="product-screen"><div class="screen-toolbar"><span>Settings <span aria-hidden="true">/</span> Realm settings</span><a href="assets/realm-settings.png" class="enlarge-link" data-enlarge data-caption="Settings — realm-approved custom fields and optional completion links" target="_blank" rel="noopener">View full screenshot <span aria-hidden="true">↗</span></a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/realm-settings-detail.png" width="356" height="229"><img src="assets/realm-settings.png" width="1280" height="1443" alt="Realm settings with employeeId approved for new connection mappings." loading="lazy"></picture></div><figcaption>Realm settings · custom field approval</figcaption></figure>
         </article>
       </div>
       <p class="settings-note">For new connections, missing or unapproved required profile fields prevent link creation; unavailable optional defaults are omitted. Update links retain their profile’s existing mapping rules. Optional Support and Return URLs inherit independently from instance settings and appear after successful setup; a profile can override either destination.</p>
-      <article id="branding"><h3>Brand the customer setup page.</h3><p>In a profile, <strong>Setup page branding</strong> sets your brand name, logo, button color and header color. You can also replace the welcome heading and message. Each invitation keeps the branding it was issued with.</p><p>Use an instance profile across realms, or a realm profile for a separate brand. Your identity provider controls its own sign-in page.</p>
-        <figure class="product-screen"><div class="screen-toolbar"><span>Profile editor / Setup page branding</span><a href="assets/setup-page-branding.png" class="enlarge-link" data-enlarge data-caption="Profile branding — name, colors and welcome text" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><img src="assets/setup-page-branding.png" width="1440" height="1000" alt="Profile editor with Northstar branding, separate button and header colors, and custom welcome text." loading="lazy"></div><figcaption>Reusable branding · fixed technical instructions</figcaption></figure>
+      <article id="branding"><h3>Brand the customer setup page.</h3><p>In a profile, <strong>Setup page branding</strong> sets your brand name, logo, button color and header color. You can also replace the welcome heading and message, then add an optional introduction with paragraphs and HTTPS links. Each invitation keeps the branding it was issued with.</p><p>Use an instance profile across realms, or a realm profile for a separate brand. Your identity provider controls its own sign-in page.</p>
+        <figure class="product-screen"><div class="screen-toolbar"><span>Profile editor / Setup page branding</span><a href="assets/setup-page-branding.png" class="enlarge-link" data-enlarge data-caption="Profile branding — name, colors and welcome text" target="_blank" rel="noopener">View full screenshot ↗</a></div><div class="screen-scroll"><picture><source media="(max-width: 650px)" srcset="assets/setup-page-branding-detail.png" width="356" height="215"><img src="assets/setup-page-branding.png" width="1062" height="769" alt="Profile editor with Northstar branding, separate button and header colors, and custom welcome text." loading="lazy"></picture></div><figcaption>Reusable branding · fixed technical instructions</figcaption></figure>
       </article>
     </section>
 
@@ -330,14 +363,18 @@
   "expirationSeconds": 86400,
   "requireTwoSuccessfulTests": true,
   "profileId": "YOUR_PROFILE_ID",
+  "connectionDisplayName": "Northstar Workforce",
+  "showOnLoginPage": true,
   "profileRevision": 1
 }</code></pre>
-          <p>Replace the profile ID and revision with an enabled profile’s <code>id</code> and latest <code>revision</code>, or omit both to use the default selection. Use 1–50 unique organization IDs and permission for every selected organization. <code>organizationId</code> also accepts a single ID; send one organization field, never both. No organization domain is required.</p>
+          <p>Replace the profile ID and revision with an enabled profile’s <code>id</code> and latest <code>revision</code>, or omit both to use the default selection. Use 1–50 unique organization IDs and permission for every selected organization. <code>organizationId</code> also accepts a single ID; send one organization field, never both. No organization domain is required. See the <a href="#provisioning">single-organization provisioning example</a> for optional directory sync.</p>
           <div class="api-table-wrap">
             <table class="api-table">
               <caption>Optional invitation settings</caption>
               <thead><tr><th scope="col">Field</th><th scope="col">What to send</th></tr></thead>
               <tbody>
+                <tr><th scope="row"><code>connectionDisplayName</code></th><td>For a new connection, an optional plain-text label of up to 80 characters. A valid single-organization name supplies the default.</td></tr>
+                <tr><th scope="row"><code>showOnLoginPage</code></th><td>For a new connection, set this to <code>true</code> to show a login-page button. It defaults to <code>false</code>. An organization’s button appears after Keycloak knows the organization.</td></tr>
                 <tr><th scope="row"><code>allowedProviderTypes</code></th><td>An array: <code>["oidc"]</code> for OpenID Connect, <code>["saml"]</code> for SAML, or <code>["oidc", "saml"]</code> for both. Omit it, or send an empty array, to use the profile’s protocols. Values are lowercase.</td></tr>
                 <tr><th scope="row"><code>expirationSeconds</code></th><td>An integer from 1 to the effective profile’s maximum. Omit for its default. Standard rules default to <code>604800</code> (7 days), with a maximum of <code>2592000</code> (30 days).</td></tr>
                 <tr><th scope="row"><code>requireTwoSuccessfulTests</code></th><td><code>true</code> requires two fresh sign-ins with the same stable account ID. Omitted or <code>false</code> preserves the profile’s requirement; it cannot disable required tests. Standard rules default to <code>false</code>.</td></tr>
@@ -346,6 +383,7 @@
               </tbody>
             </table>
           </div>
+          <p>For a single-organization or realm-wide <code>CREATE</code>, you may add <code>"provisioning": {"scopes": ["get:users", "post:users", "patch:users"], "tokenLifetimeDays": 30}</code>. Include at least one user permission. The response contains the setup link. The recipient obtains the SCIM credential only when accepting the offer.</p>
           <p>Request options must fit the effective profile’s rules: OIDC must be allowed and the lifetime must be within its maximum. A profile requirement for two tests cannot be disabled.</p>
         </details>
 
@@ -368,6 +406,7 @@
               <tbody>
                 <tr><th scope="row"><code>CREATE</code></th><td>Configure a new connection. This is the default when <code>purpose</code> is omitted, null or blank. Do not send a target connection ID.</td></tr>
                 <tr><th scope="row"><code>ROTATE_CREDENTIALS</code></th><td>Replace the target’s OIDC client secret or SAML verification certificates. A successful sign-in test is required; the effective profile may require two.</td></tr>
+                <tr><th scope="row"><code>PROVISION</code></th><td>Offer SCIM for an eligible existing connection. Include <code>targetIdentityProviderId</code> and <code>provisioning</code>.</td></tr>
                 <tr><th scope="row"><code>MAINTAIN</code></th><td>Make only the changes allowed by a saved profile’s maintenance capabilities. The effective saved profile must permit at least one capability and require two successful tests.</td></tr>
               </tbody>
             </table>
@@ -384,7 +423,7 @@
             <p>These belong to a profile’s <code>policy.maintenanceCapabilities</code> array, not the invitation request. Every nonempty capability set requires <code>policy.requireTwoSuccessfulTests: true</code>.</p>
             <dl class="api-fields">
               <div><dt><code>CREDENTIAL_ROTATION</code></dt><dd>Change credentials.</dd></div>
-              <div><dt><code>ENDPOINTS</code></dt><dd>Change protocol endpoint URLs.</dd></div>
+              <div><dt><code>ENDPOINTS</code></dt><dd>Change permitted protocol URLs. Saved query strings stay private. Enter a complete replacement URL to change one. The Keycloak owner manages SAML backchannel logout.</dd></div>
               <div><dt><code>DISPLAY_NAME</code></dt><dd>Change the connection’s display label.</dd></div>
               <div><dt><code>PROFILE_MAPPINGS</code></dt><dd>Change profile field mappings within the profile’s rules.</dd></div>
               <div><dt><code>CERTIFICATE_ADD</code></dt><dd>Add SAML verification certificates.</dd></div>
@@ -479,9 +518,9 @@ Content-Type: application/json
   <footer class="site-footer shell"><div><span class="footer-wordmark">SSO Setup Links</span><p>A Keycloak extension by illimité.</p></div><p>Development preview<br>Real interfaces. Example data.</p></footer>
 
   <dialog class="image-dialog" aria-labelledby="image-dialog-title" data-image-dialog>
-    <div class="dialog-toolbar"><h2 id="image-dialog-title">Product screenshot</h2><button class="button button-secondary" type="button" data-close-image autofocus>Close <span aria-hidden="true">×</span></button></div>
-    <div class="dialog-image-scroll" tabindex="0" role="region" aria-label="Full-size screenshot; scroll horizontally and vertically"><img alt="" data-dialog-image></div>
-    <p class="dialog-footnote">Synthetic example data · scroll to inspect the full interface · Escape to close</p>
+    <div class="dialog-toolbar"><h2 id="image-dialog-title">Product screenshot</h2><button class="button button-secondary" type="button" data-image-zoom aria-pressed="false">Actual size</button><button class="button button-secondary" type="button" data-close-image autofocus>Close <span aria-hidden="true">×</span></button></div>
+    <div class="dialog-image-scroll" tabindex="0" role="region" aria-label="Screenshot viewer"><img alt="" data-dialog-image></div>
+    <p class="dialog-footnote">Use Actual size to inspect fine detail. Press Escape to close.</p>
   </dialog>
 </body>
 </html>

@@ -85,6 +85,14 @@
   const dialogTitle = document.querySelector("#image-dialog-title");
   const closeImage = document.querySelector("[data-close-image]");
   const imageViewport = dialog.querySelector(".dialog-image-scroll");
+  const zoom = dialog.querySelector("[data-image-zoom]");
+  function setZoom(actualSize) {
+    dialog.classList.toggle("actual-size", actualSize);
+    zoom.setAttribute("aria-pressed", String(actualSize));
+    zoom.textContent = actualSize ? "Fit to width" : "Actual size";
+    imageViewport.scrollTo(0, 0);
+  }
+  zoom.addEventListener("click", () => setZoom(!dialog.classList.contains("actual-size")));
   let imageTrigger = null;
 
   document.querySelectorAll("[data-enlarge]").forEach((link) => {
@@ -95,19 +103,19 @@
       dialogTitle.textContent = link.dataset.caption;
       dialogImage.alt = link.dataset.caption;
       dialogImage.src = link.href;
+      setZoom(false);
       dialog.showModal();
-      imageViewport.scrollTo(0, 0);
     });
   });
   closeImage.addEventListener("click", () => dialog.close());
   dialog.addEventListener("keydown", (event) => {
     if (event.key !== "Tab") return;
-    if (event.shiftKey && document.activeElement === closeImage) {
+    if (event.shiftKey && document.activeElement === zoom) {
       event.preventDefault();
       imageViewport.focus();
     } else if (!event.shiftKey && document.activeElement === imageViewport) {
       event.preventDefault();
-      closeImage.focus();
+      zoom.focus();
     }
   });
   dialog.addEventListener("click", (event) => {

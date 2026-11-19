@@ -105,7 +105,8 @@ h1 span { color: var(--accent); }
 .enlarge-link { font-size: .64rem; flex-shrink: 0; text-decoration: none; font-weight: 600; color: var(--accent); }
 .enlarge-link:hover { text-decoration: underline; }
 .screen-scroll { max-height: 530px; overflow: auto; scrollbar-width: thin; scrollbar-color: #b8c7bb transparent; background: #fafafa; }
-.screen-scroll img { display: block; width: 100%; height: auto; }
+.screen-scroll img { display: block; width: auto; max-width: 100%; height: auto; margin-inline: auto; }
+.invitation-screens { display: grid; gap: 20px; min-width: 0; }
 .product-screen figcaption { padding: 10px 15px; border-top: 1px solid var(--line); font-size: .64rem; color: var(--muted); }
 .walkthrough-controls { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 22px; margin-top: 24px; border-top: 1px solid var(--line); }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; border-radius: 5px; border: 1px solid transparent; padding: 10px 16px; font-size: .77rem; font-weight: 600; line-height: 1.5; text-decoration: none; }
@@ -187,7 +188,10 @@ summary:focus-visible { outline: 3px solid #397b56; outline-offset: 5px; }
 .dialog-toolbar h2 { font-size: .9rem; line-height: 1.45; }
 .dialog-toolbar .button { flex-shrink: 0; }
 .dialog-image-scroll { overflow: auto; flex: 1; min-height: 0; background: #f7f8f8; }
-.dialog-image-scroll img { width: 1440px; max-width: none; height: auto; display: block; margin-inline: auto; }
+.dialog-image-scroll img { width: auto; max-width: 100%; height: auto; display: block; margin-inline: auto; }
+.actual-size .dialog-image-scroll img { max-width: none; }
+.dialog-toolbar h2 { margin-inline-end: auto; }
+@media (max-width: 600px) { .dialog-toolbar { flex-wrap: wrap; gap: 6px 12px; } .dialog-toolbar h2 { flex-basis: 100%; } }
 .dialog-footnote { flex-shrink: 0; padding: 12px 22px; font-size: .68rem; color: var(--muted); border-top: 1px solid var(--line); }
 
 #api .api-steps {
